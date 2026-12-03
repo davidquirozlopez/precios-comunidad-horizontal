@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <title>Planes y Membresías | Comunidad Maestríanimal</title>
-  <meta name="description" content="Únete a la Comunidad Maestríanimal. Elige entre nuestro plan Gratuito, Profesional o Maestros y lleva tu desarrollo profesional al siguiente nivel.">
+  <meta name="description" content="Mejora tu membresía en la Comunidad Maestríanimal. Elige entre nuestro plan Profesional o Maestros y lleva tu desarrollo profesional al siguiente nivel.">
   
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -36,7 +36,7 @@
           },
           screens: {
             'xs': '360px',
-            'desk': '680px', // Activa las 3 columnas dentro del ancho del contenedor de la comunidad
+            'desk': '680px', // Activa las 2 columnas dentro del ancho del contenedor de la comunidad
           }
         }
       }
@@ -63,8 +63,8 @@
 </head>
 <body class="bg-slate-50/70 text-[#333333] antialiased selection:bg-[#EDE4F7] selection:text-[#25004D]">
 
-  <!-- Contenedor Principal -->
-  <main class="max-w-6xl mx-auto px-3 xs:px-4 desk:px-3 lg:px-8 py-6 sm:py-10 lg:py-14">
+  <!-- Contenedor Principal (centrado para 2 tarjetas) -->
+  <main class="max-w-4xl mx-auto px-3 xs:px-4 sm:px-6 py-6 sm:py-10 lg:py-14">
     
     <!-- Interruptor Sticky Responsive -->
     <div class="sticky top-3 z-40 flex justify-center mb-8 sm:mb-10 px-1">
@@ -103,140 +103,47 @@
       </div>
     </div>
 
-    <!-- Grid de Tarjetas de Precios (1 columna en móvil, 3 desde 680px) -->
-    <section aria-label="Planes de suscripción" class="grid grid-cols-1 desk:grid-cols-3 gap-7 desk:gap-3.5 lg:gap-6 items-stretch pt-2">
+    <!-- Grid de Tarjetas de Precios (1 columna en móvil, 2 en horizontal desde 680px) -->
+    <section aria-label="Planes de suscripción" class="grid grid-cols-1 desk:grid-cols-2 gap-7 desk:gap-5 lg:gap-8 items-stretch pt-2">
 
       <!-- ========================================== -->
-      <!-- TARJETA 1: COMUNIDAD GRATUITA              -->
+      <!-- TARJETA 1: COMUNIDAD PROFESIONAL (POPULAR) -->
       <!-- ========================================== -->
-      <article class="bg-white border border-gray-200/90 rounded-2xl p-5 desk:p-4 lg:p-6 flex flex-col relative shadow-[0_10px_30px_rgba(0,0,0,0.03)] hover:-translate-y-1.5 hover:shadow-[0_15px_35px_rgba(0,0,0,0.08)] transition-all duration-300">
-        
-        <!-- Encabezado -->
-        <header class="text-center mb-3 lg:mb-4">
-          <h2 class="font-display font-extrabold text-xl desk:text-lg lg:text-2xl text-maestri-primary mb-2">
-            Comunidad Gratuita
-          </h2>
-          <p class="text-[13px] desk:text-xs lg:text-sm text-[#666666] leading-relaxed desk:min-h-[72px] lg:min-h-[64px]">
-            <strong class="text-[#333333] font-semibold">Ideal si quieres:</strong> conocer la experiencia, conectar con el gremio y explorar antes de pagar.
-          </p>
-        </header>
-
-        <!-- Precio -->
-        <div class="text-center my-2.5 lg:my-4 flex flex-col justify-center desk:min-h-[104px] lg:min-h-[115px]">
-          <div class="h-4 lg:h-5 hidden desk:block" aria-hidden="true"></div>
-          <div class="flex items-baseline justify-center gap-1">
-            <span class="font-display font-bold text-sm lg:text-lg text-[#333333] self-start mt-1 lg:mt-1.5">USD</span>
-            <span class="font-display font-black text-4xl desk:text-3xl xl:text-5xl text-[#222222] tracking-tight leading-none">0</span>
-            <span class="text-xs lg:text-base text-[#666666] font-medium">/siempre</span>
-          </div>
-          <div class="h-5 lg:h-6 mt-1.5" aria-hidden="true"></div>
-        </div>
-
-        <!-- Botón CTA -->
-        <div class="text-center mb-5 lg:mb-6">
-          <a 
-            href="https://comunidad.maestrianimal.com/auth/signup?redirect=%2F" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            class="block w-full py-3 desk:py-2.5 lg:py-3.5 px-3 rounded-xl font-display font-bold text-sm desk:text-xs lg:text-[15px] text-maestri-primary border-2 border-maestri-primary bg-transparent hover:bg-maestri-primary hover:text-white active:scale-[0.99] transition-all duration-200"
-          >
-            Quiero registrarme gratis
-          </a>
-          <p class="text-xs desk:text-[11px] lg:text-xs text-[#666666] mt-2.5 leading-snug desk:min-h-[32px]">
-            Acceso inmediato. Sin costo.
-          </p>
-        </div>
-
-        <!-- Lista de Características -->
-        <div class="flex-grow border-t border-gray-100 pt-4 lg:pt-5">
-          <p class="font-display font-extrabold text-sm desk:text-[13px] lg:text-sm text-[#222222] mb-3.5">
-            Incluye:
-          </p>
-          <ul class="space-y-2.5 lg:space-y-3 text-[13px] desk:text-xs lg:text-sm text-[#444444] leading-relaxed">
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
-                <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              </span>
-              <span>Participar en la comunidad y discusiones (acceso básico).</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
-                <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              </span>
-              <span>Compartir oportunidades (empleo/colaboración) y ver espacios comunitarios.</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
-                <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              </span>
-              <span>Publicaciones de servicios sociales animales (perdidos, encontrados, adopción).</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
-                <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              </span>
-              <span>Ver perfiles profesionales del directorio (sin publicar el tuyo).</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
-                <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              </span>
-              <span>Participar de las discusiones de la semana.</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
-                <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              </span>
-              <span>Acceso a una selección de recursos gratuitos.</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
-                <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              </span>
-              <span>Eventos: ver el calendario y comprar acceso a eventos puntuales (pago único).</span>
-            </li>
-          </ul>
-        </div>
-      </article>
-
-      <!-- ========================================== -->
-      <!-- TARJETA 2: COMUNIDAD PROFESIONAL (POPULAR) -->
-      <!-- ========================================== -->
-      <article class="bg-white border-[3px] border-maestri-accent rounded-2xl p-5 desk:p-4 lg:p-6 flex flex-col relative shadow-[0_15px_35px_rgba(37,0,77,0.12)] hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(37,0,77,0.16)] transition-all duration-300">
+      <article class="bg-white border-[3px] border-maestri-accent rounded-2xl p-5 desk:p-5 lg:p-7 flex flex-col relative shadow-[0_15px_35px_rgba(37,0,77,0.12)] hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(37,0,77,0.16)] transition-all duration-300">
         
         <!-- Insignia Superior -->
-        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-maestri-accent text-white px-3.5 lg:px-4 py-1 rounded-full font-display font-extrabold text-[10px] lg:text-xs uppercase tracking-wider whitespace-nowrap shadow-sm">
+        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-maestri-accent text-white px-4 py-1 rounded-full font-display font-extrabold text-[11px] sm:text-xs uppercase tracking-wider whitespace-nowrap shadow-sm">
           La mejor opción
         </div>
 
         <!-- Encabezado -->
         <header class="text-center mb-3 lg:mb-4 pt-1">
-          <h2 class="font-display font-extrabold text-xl desk:text-lg lg:text-2xl text-maestri-primary mb-2">
+          <h2 class="font-display font-extrabold text-xl desk:text-xl lg:text-2xl text-maestri-primary mb-2">
             Comunidad Profesional
           </h2>
-          <p class="text-[13px] desk:text-xs lg:text-sm text-[#666666] leading-relaxed desk:min-h-[72px] lg:min-h-[64px]">
+          <p class="text-[13px] sm:text-sm text-[#666666] leading-relaxed desk:min-h-[60px] lg:min-h-[54px]">
             <strong class="text-[#333333] font-semibold">Ideal si quieres:</strong> contenido constante, recursos aplicables y comunidad con respuesta prioritaria.
           </p>
         </header>
 
         <!-- Precio Dinámico -->
-        <div class="text-center my-2.5 lg:my-4 flex flex-col justify-center desk:min-h-[104px] lg:min-h-[115px]">
-          <span class="font-display font-bold text-[10px] lg:text-xs text-[#666666] uppercase tracking-widest mb-1">
+        <div class="text-center my-3 lg:my-4 flex flex-col justify-center desk:min-h-[110px] lg:min-h-[115px]">
+          <span class="font-display font-bold text-[11px] sm:text-xs text-[#666666] uppercase tracking-widest mb-1">
             Desde
           </span>
           <div class="flex items-baseline justify-center gap-1">
-            <span class="font-display font-bold text-sm lg:text-lg text-[#333333] self-start mt-1 lg:mt-1.5">USD</span>
+            <span class="font-display font-bold text-base lg:text-lg text-[#333333] self-start mt-1.5">USD</span>
             <span 
-              class="dynamic-price font-display font-black text-4xl desk:text-3xl xl:text-5xl text-[#222222] tracking-tight leading-none" 
+              class="dynamic-price font-display font-black text-4xl desk:text-4xl lg:text-5xl text-[#222222] tracking-tight leading-none" 
               data-mensual="19,99" 
               data-trimestral="55,90" 
               data-semestral="106,90"
             >19,99</span>
-            <span class="dynamic-period text-xs lg:text-base text-[#666666] font-medium">/mes</span>
+            <span class="dynamic-period text-sm lg:text-base text-[#666666] font-medium">/mes</span>
           </div>
-          <div class="h-5 lg:h-6 mt-1.5 flex items-center justify-center">
+          <div class="h-6 mt-1.5 flex items-center justify-center">
             <span 
-              class="dynamic-savings font-display font-extrabold text-xs lg:text-sm text-maestri-accent" 
+              class="dynamic-savings font-display font-extrabold text-xs sm:text-sm text-maestri-accent" 
               data-mensual="" 
               data-trimestral="¡Ahorras 7%!" 
               data-semestral="¡Ahorras 11%!"
@@ -250,56 +157,56 @@
             href="https://buy.stripe.com/4gM4gz70V9kQ6Pqbwh6kg05"
             target="_blank"
             rel="noopener noreferrer"
-            class="dynamic-link block w-full py-3 desk:py-2.5 lg:py-3.5 px-3 rounded-xl font-display font-bold text-sm desk:text-xs lg:text-[15px] bg-maestri-primary text-white hover:bg-maestri-primaryHover shadow-md shadow-[#25004D]/20 active:scale-[0.99] transition-all duration-200"
+            class="dynamic-link block w-full py-3.5 px-4 rounded-xl font-display font-bold text-sm sm:text-[15px] bg-maestri-primary text-white hover:bg-maestri-primaryHover shadow-md shadow-[#25004D]/20 active:scale-[0.99] transition-all duration-200"
             data-link-mensual="https://buy.stripe.com/4gM4gz70V9kQ6Pqbwh6kg05"
             data-link-trimestral="https://buy.stripe.com/fZu7sL70V2Ws5Lm1VH6kg06"
             data-link-semestral="https://buy.stripe.com/aFabJ13OJ2Ws5Lm1VH6kg07"
           >
             Quiero suscribirme
           </a>
-          <p class="text-xs desk:text-[11px] lg:text-xs text-[#666666] mt-2.5 leading-snug desk:min-h-[32px]">
+          <p class="text-xs text-[#666666] mt-2.5 leading-snug desk:min-h-[34px]">
             Pago inmediato = Acceso inmediato.<br>Cancela cuando quieras.
           </p>
         </div>
 
         <!-- Lista de Características -->
-        <div class="flex-grow border-t border-gray-100 pt-4 lg:pt-5">
-          <p class="font-display font-extrabold text-sm desk:text-[13px] lg:text-sm text-[#222222] mb-3.5">
+        <div class="flex-grow border-t border-gray-100 pt-5">
+          <p class="font-display font-extrabold text-sm text-[#222222] mb-4">
             Todo lo del Plan Gratuito +
           </p>
-          <ul class="space-y-2.5 lg:space-y-3 text-[13px] desk:text-xs lg:text-sm text-[#444444] leading-relaxed">
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
+          <ul class="space-y-3 text-[13px] sm:text-sm text-[#444444] leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="flex-shrink-0 w-[18px] h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
                 <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
               </span>
               <span>Publicar tu perfil profesional o de emprendimiento.</span>
             </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
+            <li class="flex items-start gap-2.5">
+              <span class="flex-shrink-0 w-[18px] h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
                 <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
               </span>
               <span>Mentoría semanal en vivo: resuelve dudas y recibe orientación profesional.</span>
             </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
+            <li class="flex items-start gap-2.5">
+              <span class="flex-shrink-0 w-[18px] h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
                 <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
               </span>
               <span>Biblioteca exclusiva: recursos prácticos listos para usar.</span>
             </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
+            <li class="flex items-start gap-2.5">
+              <span class="flex-shrink-0 w-[18px] h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
                 <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
               </span>
               <span>1 evento en vivo mensual incluido + grabación hasta por 1 mes.</span>
             </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
+            <li class="flex items-start gap-2.5">
+              <span class="flex-shrink-0 w-[18px] h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
                 <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
               </span>
               <span>Aprendizaje constante con el análisis de los Casos del Mes.</span>
             </li>
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
+            <li class="flex items-start gap-2.5">
+              <span class="flex-shrink-0 w-[18px] h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
                 <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
               </span>
               <span>Respuesta prioritaria en tus publicaciones (máx. 48h).</span>
@@ -309,43 +216,43 @@
       </article>
 
       <!-- ========================================== -->
-      <!-- TARJETA 3: COMUNIDAD MAESTROS (EXALUMNOS)  -->
+      <!-- TARJETA 2: COMUNIDAD MAESTROS (EXALUMNOS)  -->
       <!-- ========================================== -->
-      <article class="bg-[#fdfdfd] border border-[#d4c4e3] rounded-2xl p-5 desk:p-4 lg:p-6 flex flex-col relative shadow-[0_10px_30px_rgba(0,0,0,0.03)] hover:-translate-y-1.5 hover:shadow-[0_15px_35px_rgba(0,0,0,0.08)] transition-all duration-300">
+      <article class="bg-[#fdfdfd] border border-[#d4c4e3] rounded-2xl p-5 desk:p-5 lg:p-7 flex flex-col relative shadow-[0_10px_30px_rgba(0,0,0,0.03)] hover:-translate-y-1.5 hover:shadow-[0_15px_35px_rgba(0,0,0,0.08)] transition-all duration-300">
         
         <!-- Insignia Superior -->
-        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-maestri-primary text-white px-3.5 lg:px-4 py-1 rounded-full font-display font-extrabold text-[10px] lg:text-xs uppercase tracking-wider whitespace-nowrap shadow-sm">
+        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-maestri-primary text-white px-4 py-1 rounded-full font-display font-extrabold text-[11px] sm:text-xs uppercase tracking-wider whitespace-nowrap shadow-sm">
           Solo Exalumnos
         </div>
 
         <!-- Encabezado -->
         <header class="text-center mb-3 lg:mb-4 pt-1">
-          <h2 class="font-display font-extrabold text-xl desk:text-lg lg:text-2xl text-maestri-primary mb-2">
+          <h2 class="font-display font-extrabold text-xl desk:text-xl lg:text-2xl text-maestri-primary mb-2">
             Comunidad Maestros
           </h2>
-          <p class="text-[13px] desk:text-xs lg:text-sm text-[#666666] leading-relaxed desk:min-h-[72px] lg:min-h-[64px]">
+          <p class="text-[13px] sm:text-sm text-[#666666] leading-relaxed desk:min-h-[60px] lg:min-h-[54px]">
             <strong class="text-[#333333] font-semibold">La opción premium</strong> para exalumnos certificados: Comunidad + Repaso académico de 1 o 2 especies.
           </p>
         </header>
 
         <!-- Precio Dinámico -->
-        <div class="text-center my-2.5 lg:my-4 flex flex-col justify-center desk:min-h-[104px] lg:min-h-[115px]">
-          <span class="font-display font-bold text-[10px] lg:text-xs text-[#666666] uppercase tracking-widest mb-1">
+        <div class="text-center my-3 lg:my-4 flex flex-col justify-center desk:min-h-[110px] lg:min-h-[115px]">
+          <span class="font-display font-bold text-[11px] sm:text-xs text-[#666666] uppercase tracking-widest mb-1">
             Desde
           </span>
           <div class="flex items-baseline justify-center gap-1">
-            <span class="font-display font-bold text-sm lg:text-lg text-[#333333] self-start mt-1 lg:mt-1.5">USD</span>
+            <span class="font-display font-bold text-base lg:text-lg text-[#333333] self-start mt-1.5">USD</span>
             <span 
-              class="dynamic-price font-display font-black text-4xl desk:text-3xl xl:text-5xl text-[#222222] tracking-tight leading-none" 
+              class="dynamic-price font-display font-black text-4xl desk:text-4xl lg:text-5xl text-[#222222] tracking-tight leading-none" 
               data-mensual="39,99" 
               data-trimestral="111,90" 
               data-semestral="215,90"
             >39,99</span>
-            <span class="dynamic-period text-xs lg:text-base text-[#666666] font-medium">/mes</span>
+            <span class="dynamic-period text-sm lg:text-base text-[#666666] font-medium">/mes</span>
           </div>
-          <div class="h-5 lg:h-6 mt-1.5 flex items-center justify-center">
+          <div class="h-6 mt-1.5 flex items-center justify-center">
             <span 
-              class="dynamic-savings font-display font-extrabold text-xs lg:text-sm text-maestri-accent" 
+              class="dynamic-savings font-display font-extrabold text-xs sm:text-sm text-maestri-accent" 
               data-mensual="" 
               data-trimestral="¡Ahorras 7%!" 
               data-semestral="¡Ahorras 11%!"
@@ -359,26 +266,26 @@
             href="https://wa.me/message/OVCI3GX5LWHHN1"
             target="_blank"
             rel="noopener noreferrer"
-            class="dynamic-link block w-full py-3 desk:py-2.5 lg:py-3.5 px-3 rounded-xl font-display font-bold text-sm desk:text-xs lg:text-[15px] bg-maestri-lilac text-maestri-primary hover:bg-maestri-lilacHover active:scale-[0.99] transition-all duration-200"
+            class="dynamic-link block w-full py-3.5 px-4 rounded-xl font-display font-bold text-sm sm:text-[15px] bg-maestri-lilac text-maestri-primary hover:bg-maestri-lilacHover active:scale-[0.99] transition-all duration-200"
             data-link-mensual="https://wa.me/message/OVCI3GX5LWHHN1"
             data-link-trimestral="https://wa.me/message/OVCI3GX5LWHHN1"
             data-link-semestral="https://wa.me/message/OVCI3GX5LWHHN1"
           >
             Validar por WhatsApp
           </a>
-          <p class="text-xs desk:text-[11px] lg:text-xs text-[#666666] mt-2.5 leading-snug desk:min-h-[32px]">
+          <p class="text-xs text-[#666666] mt-2.5 leading-snug desk:min-h-[34px]">
             Requiere validación previa de certificación.
           </p>
         </div>
 
         <!-- Lista de Características -->
-        <div class="flex-grow border-t border-gray-100 pt-4 lg:pt-5">
-          <p class="font-display font-extrabold text-sm desk:text-[13px] lg:text-sm text-[#222222] mb-3.5">
+        <div class="flex-grow border-t border-gray-100 pt-5">
+          <p class="font-display font-extrabold text-sm text-[#222222] mb-4">
             Todo lo del Plan Profesional +
           </p>
-          <ul class="space-y-2.5 lg:space-y-3 text-[13px] desk:text-xs lg:text-sm text-[#444444] leading-relaxed">
-            <li class="flex items-start gap-2">
-              <span class="flex-shrink-0 w-[16px] h-[16px] lg:w-[18px] lg:h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
+          <ul class="space-y-3 text-[13px] sm:text-sm text-[#444444] leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="flex-shrink-0 w-[18px] h-[18px] mt-0.5 rounded-full bg-maestri-primary text-white flex items-center justify-center" aria-hidden="true">
                 <svg class="w-2.5 h-2.5 stroke-[3]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
               </span>
               <span>Acceso a los videos académicos de repaso de las especies en las que ya estás certificado/a.</span>
